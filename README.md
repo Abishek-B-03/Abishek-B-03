@@ -7,7 +7,7 @@
 - Scored **97.6%** in Grade 10 and **96.5%** in Grade 12.
 - I'm Currently learning **Front-end Development** 💻
 - Preparing for **2026 Summer Internship** 👨‍💻
-
+- Fun Fact: I am **Sports Person**.⚽
 ---
 
 ### I know coding in:
